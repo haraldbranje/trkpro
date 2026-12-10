@@ -1,0 +1,31 @@
+{
+  "beats": [
+    {
+      "id": "trk-boombap-callejon",
+      "title": "Callejón 94",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 90,
+      "musicalKey": "F menor",
+      "url": "./beats/trk-callejon-90bpm.mp3"
+    },
+    {
+      "id": "trk-drumless-terciopelo",
+      "title": "Terciopelo Gris",
+      "producer": "TRK PRO",
+      "style": "Drumless",
+      "bpm": 82,
+      "musicalKey": "C menor",
+      "url": "./beats/trk-terciopelo-82bpm.mp3"
+    },
+    {
+      "id": "trk-trap-subsuelo",
+      "title": "Subsuelo 808",
+      "producer": "TRK PRO",
+      "style": "Trap Oscuro",
+      "bpm": 138,
+      "musicalKey": "D# menor",
+      "url": "./beats/trk-subsuelo-138bpm.mp3"
+    }
+  ]
+}
