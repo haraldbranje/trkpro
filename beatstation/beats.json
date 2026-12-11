@@ -1,6 +1,51 @@
 {
   "beats": [
     {
+      "id": "public-midnight-fjord-trk-pro-trap-soul-90bpm-key",
+      "title": "Midnight Fjord",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 90,
+      "musicalKey": "N/A",
+      "url": "./beats/Midnight%20Fjord%20-%20TRK%20PRO%20-%20Trap%20Soul%20-%2090BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-basement-tape-trk-pro-horrorcore-95bpm-key",
+      "title": "Basement Tape",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 95,
+      "musicalKey": "N/A",
+      "url": "./beats/Basement%20Tape%20-%20TRK%20PRO%20-%20Horrorcore%20-%2095BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-dead-tape-trk-pro-horrorcore-95bpm-key",
+      "title": "Dead Tape",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 95,
+      "musicalKey": "N/A",
+      "url": "./beats/Dead%20Tape%20-%20TRK%20PRO%20-%20Horrorcore%20-%2095BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-cold-wax-trk-pro-hardcore-boombap-92bpm-d-menor",
+      "title": "Cold Wax",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 92,
+      "musicalKey": "D menor",
+      "url": "./beats/Cold%20Wax%20-%20TRK%20PRO%20-%20Hardcore%20Boombap%20-%2092BPM%20-%20D%20menor.mp3"
+    },
+    {
+      "id": "public-cold-asphalt-trk-pro-hardcore-boombap-92bpm-d-menor",
+      "title": "Cold Asphalt",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 92,
+      "musicalKey": "D menor",
+      "url": "./beats/Cold%20Asphalt%20-%20TRK%20PRO%20-%20Hardcore%20Boombap%20-%2092BPM%20-%20D%20menor.mp3"
+    },
+    {
       "id": "trk-boombap-callejon",
       "title": "Callejón 94",
       "producer": "TRK PRO",
