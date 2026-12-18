@@ -1,0 +1,211 @@
+{
+  "beats": [
+    {
+      "id": "public-city-grime-trk-pro-boombap-94bpm-key",
+      "title": "City Grime",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 94,
+      "musicalKey": "N/A",
+      "url": "./beats/City%20Grime%20-%20TRK%20PRO%20-%20Boombap%20-%2094BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-skaldic-dub-trk-pro-dub-rap-73bpm-key",
+      "title": "Skaldic Dub",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 73,
+      "musicalKey": "N/A",
+      "url": "./beats/Skaldic%20Dub%20-%20TRK%20PRO%20-%20Dub%20Rap%20-%2073BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-ra-ces-oscuras-trk-pro-chilean-hip-hop-90bpm-key",
+      "title": "Raíces Oscuras",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 90,
+      "musicalKey": "N/A",
+      "url": "./beats/Ra%C3%ADces%20Oscuras%20-%20TRK%20PRO%20-%20Chilean%20Hip%20Hop%20-%2090BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-grimework-trk-pro-funky-grime-93bpm-key",
+      "title": "Grimework",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 93,
+      "musicalKey": "N/A",
+      "url": "./beats/Grimework%20-%20TRK%20PRO%20-%20Funky%20Grime%20-%2093BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-eastside-havana-trk-pro-latin-boombap-94bpm-key",
+      "title": "Eastside Havana",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 94,
+      "musicalKey": "N/A",
+      "url": "./beats/Eastside%20Havana%20-%20TRK%20PRO%20-%20Latin%20Boombap%20-%2094BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-dread-menace-trk-pro-dub-rap-90bpm-key",
+      "title": "Dread Menace",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 90,
+      "musicalKey": "N/A",
+      "url": "./beats/Dread%20Menace%20-%20TRK%20PRO%20-%20Dub%20Rap%20-%2090BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-late-night-shadow-trk-pro-ominous-boombap-91bpm-key",
+      "title": "Late Night Shadow",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 91,
+      "musicalKey": "N/A",
+      "url": "./beats/Late%20Night%20Shadow%20-%20TRK%20PRO%20-%20Ominous%20Boombap%20-%2091BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-smoke-vinyl-trk-pro-latin-boombap-90bpm-key",
+      "title": "Smoke & Vinyl",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 90,
+      "musicalKey": "N/A",
+      "url": "./beats/Smoke%20%26%20Vinyl%20-%20TRK%20PRO%20-%20Latin%20Boombap%20-%2090BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-crime-family-trk-pro-cinematic-hip-hop-90bpm-key",
+      "title": "Crime Family",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 90,
+      "musicalKey": "N/A",
+      "url": "./beats/Crime%20Family%20-%20TRK%20PRO%20-%20Cinematic%20Hip%20Hop%20-%2090BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-brooklyn-grime-trk-pro-gritty-boombap-96bpm-key",
+      "title": "Brooklyn Grime",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 96,
+      "musicalKey": "N/A",
+      "url": "./beats/Brooklyn%20Grime%20-%20TRK%20PRO%20-%20Gritty%20Boombap%20-%2096BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-raw-grime-trk-pro-gritty-boombap-96bpm-key",
+      "title": "Raw Grime",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 96,
+      "musicalKey": "N/A",
+      "url": "./beats/Raw%20Grime%20-%20TRK%20PRO%20-%20Gritty%20Boombap%20-%2096BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-b-minor-midnight-ii-trk-pro-r-b-85bpm-b-menor",
+      "title": "B Minor Midnight II",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 85,
+      "musicalKey": "B menor",
+      "url": "./beats/B%20Minor%20Midnight%20II%20-%20TRK%20PRO%20-%20R%26B%20-%2085BPM%20-%20B%20menor.mp3"
+    },
+    {
+      "id": "public-brass-noir-trk-pro-boombap-90bpm-g-minor",
+      "title": "Brass Noir",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 90,
+      "musicalKey": "G minor",
+      "url": "./beats/Brass%20Noir%20-%20TRK%20PRO%20-%20Boombap%20-%2090BPM%20-%20G%20minor.mp3"
+    },
+    {
+      "id": "public-santiago-mirage-trk-pro-chilean-hip-hop-96bpm-c-minor",
+      "title": "Santiago Mirage",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 96,
+      "musicalKey": "C# minor",
+      "url": "./beats/Santiago%20Mirage%20-%20TRK%20PRO%20-%20Chilean%20Hip%20Hop%20-%2096BPM%20-%20C%23%20minor.mp3"
+    },
+    {
+      "id": "public-oud-iron-trk-pro-chilean-hip-hop-96bpm-c-minor",
+      "title": "Oud & Iron",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 96,
+      "musicalKey": "C Minor",
+      "url": "./beats/Oud%20%26%20Iron%20-%20TRK%20PRO%20-%20Chilean%20Hip%20Hop%20-%2096BPM%20-%20C%20Minor.mp3"
+    },
+    {
+      "id": "public-analog-menace-trk-pro-funky-rap-95bpm-d-minor",
+      "title": "Analog Menace",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 95,
+      "musicalKey": "D minor",
+      "url": "./beats/Analog%20Menace%20-%20TRK%20PRO%20-%20Funky%20Rap%20-%2095BPM%20-%20D%20minor.mp3"
+    },
+    {
+      "id": "public-midnight-fjord-trk-pro-trap-soul-90bpm-d-minor",
+      "title": "Midnight Fjord",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 90,
+      "musicalKey": "D minor",
+      "url": "./beats/Midnight%20Fjord%20-%20TRK%20PRO%20-%20Trap%20Soul%20-%2090BPM%20-%20D%20minor.mp3"
+    },
+    {
+      "id": "public-dead-tape-trk-pro-horrorcore-95bpm-d-minor",
+      "title": "Dead Tape",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 95,
+      "musicalKey": "D minor",
+      "url": "./beats/Dead%20Tape%20-%20TRK%20PRO%20-%20Horrorcore%20-%2095BPM%20-%20D%20minor.mp3"
+    },
+    {
+      "id": "public-cold-wax-trk-pro-hardcore-boombap-92bpm-d-menor",
+      "title": "Cold Wax",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 92,
+      "musicalKey": "D menor",
+      "url": "./beats/Cold%20Wax%20-%20TRK%20PRO%20-%20Hardcore%20Boombap%20-%2092BPM%20-%20D%20menor.mp3"
+    },
+    {
+      "id": "public-cold-asphalt-trk-pro-hardcore-boombap-92bpm-d-menor",
+      "title": "Cold Asphalt",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 92,
+      "musicalKey": "D menor",
+      "url": "./beats/Cold%20Asphalt%20-%20TRK%20PRO%20-%20Hardcore%20Boombap%20-%2092BPM%20-%20D%20menor.mp3"
+    },
+    {
+      "id": "trk-boombap-callejon",
+      "title": "Callejón 94",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 90,
+      "musicalKey": "F menor",
+      "url": "./beats/trk-callejon-90bpm.mp3"
+    },
+    {
+      "id": "trk-drumless-terciopelo",
+      "title": "Terciopelo Gris",
+      "producer": "TRK PRO",
+      "style": "Drumless",
+      "bpm": 82,
+      "musicalKey": "C menor",
+      "url": "./beats/trk-terciopelo-82bpm.mp3"
+    },
+    {
+      "id": "trk-trap-subsuelo",
+      "title": "Subsuelo 808",
+      "producer": "TRK PRO",
+      "style": "Trap Oscuro",
+      "bpm": 138,
+      "musicalKey": "D# menor",
+      "url": "./beats/trk-subsuelo-138bpm.mp3"
+    }
+  ]
+}
