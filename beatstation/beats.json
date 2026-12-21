@@ -1,0 +1,868 @@
+{
+  "beats": [
+    {
+      "id": "public-esquina-subterr-nea-trk-pro-west-coast-99bpm-key",
+      "title": "Esquina Subterránea",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 99,
+      "musicalKey": "N/A",
+      "url": "./beats/Esquina%20Subterr%C3%A1nea%20-%20TRK%20PRO%20-%20West%20Coast%20-%2099BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-brasa-y-vinilo-trk-pro-boombap-100bpm-key",
+      "title": "Brasa y Vinilo",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 100,
+      "musicalKey": "N/A",
+      "url": "./beats/Brasa%20y%20Vinilo%20-%20TRK%20PRO%20-%20Boombap%20-%20100BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-cryptic-drift-trk-pro-boombap-85bpm-key",
+      "title": "Cryptic Drift",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 85,
+      "musicalKey": "N/A",
+      "url": "./beats/Cryptic%20Drift%20-%20TRK%20PRO%20-%20Boombap%20-%2085BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-polvo-de-bronce-trk-pro-boombap-76bpm-key",
+      "title": "Polvo de Bronce",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 76,
+      "musicalKey": "N/A",
+      "url": "./beats/Polvo%20de%20Bronce%20-%20TRK%20PRO%20-%20Boombap%20-%2076BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-callej-n-del-tambor-trk-pro-boombap-81bpm-key",
+      "title": "Callejón del Tambor",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 81,
+      "musicalKey": "N/A",
+      "url": "./beats/Callej%C3%B3n%20del%20Tambor%20-%20TRK%20PRO%20-%20Boombap%20-%2081BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-reel-cello-trk-pro-boombap-99bpm-key",
+      "title": "Reel & Cello",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 99,
+      "musicalKey": "N/A",
+      "url": "./beats/Reel%20%26%20Cello%20-%20TRK%20PRO%20-%20Boombap%20-%2099BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-avenida-de-hierro-trk-pro-boombap-102bpm-key",
+      "title": "Avenida de Hierro",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 102,
+      "musicalKey": "N/A",
+      "url": "./beats/Avenida%20de%20Hierro%20-%20TRK%20PRO%20-%20Boombap%20-%20102BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-velvet-cut-trk-pro-boombap-92bpm-key",
+      "title": "Velvet Cut",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 92,
+      "musicalKey": "N/A",
+      "url": "./beats/Velvet%20Cut%20-%20TRK%20PRO%20-%20Boombap%20-%2092BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-incienso-de-barrio-trk-pro-boombap-105bpm-key",
+      "title": "Incienso de Barrio",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 105,
+      "musicalKey": "N/A",
+      "url": "./beats/Incienso%20de%20Barrio%20-%20TRK%20PRO%20-%20Boombap%20-%20105BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-patio-de-mezcal-trk-pro-boombap-104bpm-key",
+      "title": "Patio de Mezcal",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 104,
+      "musicalKey": "N/A",
+      "url": "./beats/Patio%20de%20Mezcal%20-%20TRK%20PRO%20-%20Boombap%20-%20104BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-s-tano-de-holl-n-trk-pro-boombap-104bpm-key",
+      "title": "Sótano de Hollín",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 104,
+      "musicalKey": "N/A",
+      "url": "./beats/S%C3%B3tano%20de%20Holl%C3%ADn%20-%20TRK%20PRO%20-%20Boombap%20-%20104BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-mapocho-nocturno-trk-pro-boombap-94bpm-key",
+      "title": "Mapocho Nocturno",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 94,
+      "musicalKey": "N/A",
+      "url": "./beats/Mapocho%20Nocturno%20-%20TRK%20PRO%20-%20Boombap%20-%2094BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-la-d-y-acetato-trk-pro-boombap-95bpm-key",
+      "title": "Laúd y Acetato",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 95,
+      "musicalKey": "N/A",
+      "url": "./beats/La%C3%BAd%20y%20Acetato%20-%20TRK%20PRO%20-%20Boombap%20-%2095BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-marea-oscura-trk-pro-boombap-95bpm-key",
+      "title": "Marea Oscura",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 95,
+      "musicalKey": "N/A",
+      "url": "./beats/Marea%20Oscura%20-%20TRK%20PRO%20-%20Boombap%20-%2095BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-midnight-curb-trk-pro-boombap-100bpm-key",
+      "title": "Midnight Curb",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 100,
+      "musicalKey": "N/A",
+      "url": "./beats/Midnight%20Curb%20-%20TRK%20PRO%20-%20Boombap%20-%20100BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-penumbra-y-foco-trk-pro-boombap-96bpm-key",
+      "title": "Penumbra y Foco",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 96,
+      "musicalKey": "N/A",
+      "url": "./beats/Penumbra%20y%20Foco%20-%20TRK%20PRO%20-%20Boombap%20-%2096BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-faded-sunset-trk-pro-boombap-84bpm-key",
+      "title": "Faded Sunset",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 84,
+      "musicalKey": "N/A",
+      "url": "./beats/Faded%20Sunset%20-%20TRK%20PRO%20-%20Boombap%20-%2084BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-cinta-de-memoria-trk-pro-boombap-105bpm-key",
+      "title": "Cinta de Memoria",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 105,
+      "musicalKey": "N/A",
+      "url": "./beats/Cinta%20de%20Memoria%20-%20TRK%20PRO%20-%20Boombap%20-%20105BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-eco-de-rhodes-trk-pro-boombap-99bpm-key",
+      "title": "Eco de Rhodes",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 99,
+      "musicalKey": "N/A",
+      "url": "./beats/Eco%20de%20Rhodes%20-%20TRK%20PRO%20-%20Boombap%20-%2099BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-afterhours-trk-pro-west-coast-95bpm-key",
+      "title": "Afterhours",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 95,
+      "musicalKey": "N/A",
+      "url": "./beats/Afterhours%20-%20TRK%20PRO%20-%20West%20Coast%20-%2095BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-toque-de-queda-trk-pro-boombap-102bpm-key",
+      "title": "Toque de Queda",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 102,
+      "musicalKey": "N/A",
+      "url": "./beats/Toque%20de%20Queda%20-%20TRK%20PRO%20-%20Boombap%20-%20102BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-insomnia-kit-trk-pro-boombap-94bpm-key",
+      "title": "Insomnia Kit",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 94,
+      "musicalKey": "N/A",
+      "url": "./beats/Insomnia%20Kit%20-%20TRK%20PRO%20-%20Boombap%20-%2094BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-orquesta-de-barrio-trk-pro-boombap-90bpm-key",
+      "title": "Orquesta de Barrio",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 90,
+      "musicalKey": "N/A",
+      "url": "./beats/Orquesta%20de%20Barrio%20-%20TRK%20PRO%20-%20Boombap%20-%2090BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-tube-overdrive-trk-pro-boombap-90bpm-key",
+      "title": "Tube Overdrive",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 90,
+      "musicalKey": "N/A",
+      "url": "./beats/Tube%20Overdrive%20-%20TRK%20PRO%20-%20Boombap%20-%2090BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-grano-an-logo-trk-pro-boombap-90bpm-key",
+      "title": "Grano Análogo",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 90,
+      "musicalKey": "N/A",
+      "url": "./beats/Grano%20An%C3%A1logo%20-%20TRK%20PRO%20-%20Boombap%20-%2090BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-bolero-seco-trk-pro-boombap-104bpm-key",
+      "title": "Bolero Seco",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 104,
+      "musicalKey": "N/A",
+      "url": "./beats/Bolero%20Seco%20-%20TRK%20PRO%20-%20Boombap%20-%20104BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-asfalto-fr-o-trk-pro-boombap-95bpm-key",
+      "title": "Asfalto Frío",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 95,
+      "musicalKey": "N/A",
+      "url": "./beats/Asfalto%20Fr%C3%ADo%20-%20TRK%20PRO%20-%20Boombap%20-%2095BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-cortina-met-lica-trk-pro-boombap-104bpm-key",
+      "title": "Cortina Metálica",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 104,
+      "musicalKey": "N/A",
+      "url": "./beats/Cortina%20Met%C3%A1lica%20-%20TRK%20PRO%20-%20Boombap%20-%20104BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-cuerdas-de-venganza-trk-pro-boombap-91bpm-key",
+      "title": "Cuerdas de Venganza",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 91,
+      "musicalKey": "N/A",
+      "url": "./beats/Cuerdas%20de%20Venganza%20-%20TRK%20PRO%20-%20Boombap%20-%2091BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-golpe-de-hierro-trk-pro-boombap-95bpm-key",
+      "title": "Golpe de Hierro",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 95,
+      "musicalKey": "N/A",
+      "url": "./beats/Golpe%20de%20Hierro%20-%20TRK%20PRO%20-%20Boombap%20-%2095BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-bunker-97-trk-pro-boombap-97bpm-key",
+      "title": "Bunker 97",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 97,
+      "musicalKey": "N/A",
+      "url": "./beats/Bunker%2097%20-%20TRK%20PRO%20-%20Boombap%20-%2097BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-viol-n-de-calle-trk-pro-boombap-100bpm-key",
+      "title": "Violín de Calle",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 100,
+      "musicalKey": "N/A",
+      "url": "./beats/Viol%C3%ADn%20de%20Calle%20-%20TRK%20PRO%20-%20Boombap%20-%20100BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-muted-tape-trk-pro-boombap-93bpm-key",
+      "title": "Muted Tape",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 93,
+      "musicalKey": "N/A",
+      "url": "./beats/Muted%20Tape%20-%20TRK%20PRO%20-%20Boombap%20-%2093BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-offbeat-swing-trk-pro-boombap-92bpm-key",
+      "title": "Offbeat Swing",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 92,
+      "musicalKey": "N/A",
+      "url": "./beats/Offbeat%20Swing%20-%20TRK%20PRO%20-%20Boombap%20-%2092BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-vereda-lenta-trk-pro-boombap-90bpm-key",
+      "title": "Vereda Lenta",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 90,
+      "musicalKey": "N/A",
+      "url": "./beats/Vereda%20Lenta%20-%20TRK%20PRO%20-%20Boombap%20-%2090BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-ltimo-tren-trk-pro-boombap-90bpm-key",
+      "title": "Último Tren",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 90,
+      "musicalKey": "N/A",
+      "url": "./beats/%C3%9Altimo%20Tren%20-%20TRK%20PRO%20-%20Boombap%20-%2090BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-vigilia-trk-pro-boombap-104bpm-key",
+      "title": "Vigilia",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 104,
+      "musicalKey": "N/A",
+      "url": "./beats/Vigilia%20-%20TRK%20PRO%20-%20Boombap%20-%20104BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-aguja-y-corte-trk-pro-boombap-91bpm-key",
+      "title": "Aguja y Corte",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 91,
+      "musicalKey": "N/A",
+      "url": "./beats/Aguja%20y%20Corte%20-%20TRK%20PRO%20-%20Boombap%20-%2091BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-peso-de-plomo-trk-pro-boombap-93bpm-key",
+      "title": "Peso de Plomo",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 93,
+      "musicalKey": "N/A",
+      "url": "./beats/Peso%20de%20Plomo%20-%20TRK%20PRO%20-%20Boombap%20-%2093BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-foggy-fender-trk-pro-boombap-100bpm-key",
+      "title": "Foggy Fender",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 100,
+      "musicalKey": "N/A",
+      "url": "./beats/Foggy%20Fender%20-%20TRK%20PRO%20-%20Boombap%20-%20100BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-arm-nica-oxidada-trk-pro-boombap-76bpm-key",
+      "title": "Armónica Oxidada",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 76,
+      "musicalKey": "N/A",
+      "url": "./beats/Arm%C3%B3nica%20Oxidada%20-%20TRK%20PRO%20-%20Boombap%20-%2076BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-filo-de-navaja-trk-pro-boombap-87bpm-key",
+      "title": "Filo de Navaja",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 87,
+      "musicalKey": "N/A",
+      "url": "./beats/Filo%20de%20Navaja%20-%20TRK%20PRO%20-%20Boombap%20-%2087BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-la-d-crudo-trk-pro-boombap-90bpm-key",
+      "title": "Laúd Crudo",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 90,
+      "musicalKey": "N/A",
+      "url": "./beats/La%C3%BAd%20Crudo%20-%20TRK%20PRO%20-%20Boombap%20-%2090BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-polvo-de-carb-n-trk-pro-boombap-92bpm-key",
+      "title": "Polvo de Carbón",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 92,
+      "musicalKey": "N/A",
+      "url": "./beats/Polvo%20de%20Carb%C3%B3n%20-%20TRK%20PRO%20-%20Boombap%20-%2092BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-bronce-quemado-trk-pro-boombap-104bpm-key",
+      "title": "Bronce Quemado",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 104,
+      "musicalKey": "N/A",
+      "url": "./beats/Bronce%20Quemado%20-%20TRK%20PRO%20-%20Boombap%20-%20104BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-sombra-balc-nica-trk-pro-boombap-110bpm-key",
+      "title": "Sombra Balcánica",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 110,
+      "musicalKey": "N/A",
+      "url": "./beats/Sombra%20Balc%C3%A1nica%20-%20TRK%20PRO%20-%20Boombap%20-%20110BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-trompeta-negra-trk-pro-boombap-97bpm-key",
+      "title": "Trompeta Negra",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 97,
+      "musicalKey": "N/A",
+      "url": "./beats/Trompeta%20Negra%20-%20TRK%20PRO%20-%20Boombap%20-%2097BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-coro-de-piedra-trk-pro-boombap-95bpm-key",
+      "title": "Coro de Piedra",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 95,
+      "musicalKey": "N/A",
+      "url": "./beats/Coro%20de%20Piedra%20-%20TRK%20PRO%20-%20Boombap%20-%2095BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-niebla-en-la-cordillera-trk-pro-boombap-96bpm-key",
+      "title": "Niebla en la Cordillera",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 96,
+      "musicalKey": "N/A",
+      "url": "./beats/Niebla%20en%20la%20Cordillera%20-%20TRK%20PRO%20-%20Boombap%20-%2096BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-luz-de-farol-trk-pro-boombap-86bpm-key",
+      "title": "Luz de Farol",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 86,
+      "musicalKey": "N/A",
+      "url": "./beats/Luz%20de%20Farol%20-%20TRK%20PRO%20-%20Boombap%20-%2086BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-bloque-h-medo-trk-pro-west-coast-102bpm-key",
+      "title": "Bloque Húmedo",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 102,
+      "musicalKey": "N/A",
+      "url": "./beats/Bloque%20H%C3%BAmedo%20-%20TRK%20PRO%20-%20West%20Coast%20-%20102BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-avenida-nublada-trk-pro-boombap-104bpm-key",
+      "title": "Avenida Nublada",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 104,
+      "musicalKey": "N/A",
+      "url": "./beats/Avenida%20Nublada%20-%20TRK%20PRO%20-%20Boombap%20-%20104BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-wax-rise-trk-pro-east-coast-102bpm-key",
+      "title": "Wax Rise",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 102,
+      "musicalKey": "N/A",
+      "url": "./beats/Wax%20Rise%20-%20TRK%20PRO%20-%20East%20Coast%20-%20102BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-ceniza-dub-trk-pro-boombap-104bpm-key",
+      "title": "Ceniza Dub",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 104,
+      "musicalKey": "N/A",
+      "url": "./beats/Ceniza%20Dub%20-%20TRK%20PRO%20-%20Boombap%20-%20104BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-humboldt-dub-trk-pro-east-coast-51bpm-key",
+      "title": "Humboldt Dub",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 51,
+      "musicalKey": "N/A",
+      "url": "./beats/Humboldt%20Dub%20-%20TRK%20PRO%20-%20East%20Coast%20-%2051BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-teclas-de-barro-trk-pro-boombap-90bpm-key",
+      "title": "Teclas de Barro",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 90,
+      "musicalKey": "N/A",
+      "url": "./beats/Teclas%20de%20Barro%20-%20TRK%20PRO%20-%20Boombap%20-%2090BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-flauta-de-humo-trk-pro-boombap-90bpm-key",
+      "title": "Flauta de Humo",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 90,
+      "musicalKey": "N/A",
+      "url": "./beats/Flauta%20de%20Humo%20-%20TRK%20PRO%20-%20Boombap%20-%2090BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-caja-sucia-trk-pro-boombap-95bpm-key",
+      "title": "Caja Sucia",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 95,
+      "musicalKey": "N/A",
+      "url": "./beats/Caja%20Sucia%20-%20TRK%20PRO%20-%20Boombap%20-%2095BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-gravel-snare-trk-pro-boombap-95bpm-key",
+      "title": "Gravel Snare",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 95,
+      "musicalKey": "N/A",
+      "url": "./beats/Gravel%20Snare%20-%20TRK%20PRO%20-%20Boombap%20-%2095BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-funk-de-medianoche-trk-pro-boombap-95bpm-key",
+      "title": "Funk de Medianoche",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 95,
+      "musicalKey": "N/A",
+      "url": "./beats/Funk%20de%20Medianoche%20-%20TRK%20PRO%20-%20Boombap%20-%2095BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-obsidian-synth-trk-pro-boombap-100bpm-key",
+      "title": "Obsidian Synth",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 100,
+      "musicalKey": "N/A",
+      "url": "./beats/Obsidian%20Synth%20-%20TRK%20PRO%20-%20Boombap%20-%20100BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-b-veda-de-concreto-trk-pro-boombap-100bpm-key",
+      "title": "Bóveda de Concreto",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 100,
+      "musicalKey": "N/A",
+      "url": "./beats/B%C3%B3veda%20de%20Concreto%20-%20TRK%20PRO%20-%20Boombap%20-%20100BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-oud-panor-mico-trk-pro-boombap-92bpm-key",
+      "title": "Oud Panorámico",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 92,
+      "musicalKey": "N/A",
+      "url": "./beats/Oud%20Panor%C3%A1mico%20-%20TRK%20PRO%20-%20Boombap%20-%2092BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-b-veda-de-cintas-trk-pro-boombap-105bpm-key",
+      "title": "Bóveda de Cintas",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 105,
+      "musicalKey": "N/A",
+      "url": "./beats/B%C3%B3veda%20de%20Cintas%20-%20TRK%20PRO%20-%20Boombap%20-%20105BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-tropical-wax-trk-pro-boombap-100bpm-key",
+      "title": "Tropical Wax",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 100,
+      "musicalKey": "N/A",
+      "url": "./beats/Tropical%20Wax%20-%20TRK%20PRO%20-%20Boombap%20-%20100BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-sesi-n-del-tr-pico-trk-pro-boombap-98bpm-key",
+      "title": "Sesión del Trópico",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 98,
+      "musicalKey": "N/A",
+      "url": "./beats/Sesi%C3%B3n%20del%20Tr%C3%B3pico%20-%20TRK%20PRO%20-%20Boombap%20-%2098BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-east-harlem-tape-trk-pro-latin-boombap-95bpm-key",
+      "title": "East Harlem Tape",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 95,
+      "musicalKey": "N/A",
+      "url": "./beats/East%20Harlem%20Tape%20-%20TRK%20PRO%20-%20Latin%20Boombap%20-%2095BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-santiago-nocturno-trk-pro-chilean-hip-hop-92bpm-key",
+      "title": "Santiago Nocturno",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 92,
+      "musicalKey": "N/A",
+      "url": "./beats/Santiago%20Nocturno%20-%20TRK%20PRO%20-%20Chilean%20Hip%20Hop%20-%2092BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-cold-pavements-trk-pro-dusty-boombap-90bpm-key",
+      "title": "Cold Pavements",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 90,
+      "musicalKey": "N/A",
+      "url": "./beats/Cold%20Pavements%20-%20TRK%20PRO%20-%20Dusty%20Boombap%20-%2090BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-shadowed-path-trk-pro-dark-boombap-90bpm-key",
+      "title": "Shadowed Path",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 90,
+      "musicalKey": "N/A",
+      "url": "./beats/Shadowed%20Path%20-%20TRK%20PRO%20-%20Dark%20Boombap%20-%2090BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-street-throat-trk-pro-aggressive-boombap-88bpm-key",
+      "title": "Street Throat",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 88,
+      "musicalKey": "N/A",
+      "url": "./beats/Street%20Throat%20-%20TRK%20PRO%20-%20Aggressive%20Boombap%20-%2088BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-dust-and-shadow-trk-pro-eerie-boombap-88bpm-key",
+      "title": "Dust and Shadow",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 88,
+      "musicalKey": "N/A",
+      "url": "./beats/Dust%20and%20Shadow%20-%20TRK%20PRO%20-%20Eerie%20Boombap%20-%2088BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-foggy-nights-trk-pro-dark-trap-soul-83bpm-key",
+      "title": "Foggy Nights",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 83,
+      "musicalKey": "N/A",
+      "url": "./beats/Foggy%20Nights%20-%20TRK%20PRO%20-%20Dark%20Trap%20Soul%20-%2083BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-apocalypse-tape-trk-pro-80s-boombap-85bpm-key",
+      "title": "Apocalypse Tape",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 85,
+      "musicalKey": "N/A",
+      "url": "./beats/Apocalypse%20Tape%20-%20TRK%20PRO%20-%2080s%20Boombap%20-%2085BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-street-prophecy-trk-pro-80s-boombap-97bpm-key",
+      "title": "Street Prophecy",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 97,
+      "musicalKey": "N/A",
+      "url": "./beats/Street%20Prophecy%20-%20TRK%20PRO%20-%2080s%20Boombap%20-%2097BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-city-grime-trk-pro-boombap-94bpm-key",
+      "title": "City Grime",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 94,
+      "musicalKey": "N/A",
+      "url": "./beats/City%20Grime%20-%20TRK%20PRO%20-%20Boombap%20-%2094BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-skaldic-dub-trk-pro-dub-rap-73bpm-key",
+      "title": "Skaldic Dub",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 73,
+      "musicalKey": "N/A",
+      "url": "./beats/Skaldic%20Dub%20-%20TRK%20PRO%20-%20Dub%20Rap%20-%2073BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-ra-ces-oscuras-trk-pro-chilean-hip-hop-90bpm-key",
+      "title": "Raíces Oscuras",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 90,
+      "musicalKey": "N/A",
+      "url": "./beats/Ra%C3%ADces%20Oscuras%20-%20TRK%20PRO%20-%20Chilean%20Hip%20Hop%20-%2090BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-grimework-trk-pro-funky-grime-93bpm-key",
+      "title": "Grimework",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 93,
+      "musicalKey": "N/A",
+      "url": "./beats/Grimework%20-%20TRK%20PRO%20-%20Funky%20Grime%20-%2093BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-eastside-havana-trk-pro-latin-boombap-94bpm-key",
+      "title": "Eastside Havana",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 94,
+      "musicalKey": "N/A",
+      "url": "./beats/Eastside%20Havana%20-%20TRK%20PRO%20-%20Latin%20Boombap%20-%2094BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-dread-menace-trk-pro-dub-rap-90bpm-key",
+      "title": "Dread Menace",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 90,
+      "musicalKey": "N/A",
+      "url": "./beats/Dread%20Menace%20-%20TRK%20PRO%20-%20Dub%20Rap%20-%2090BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-crime-family-trk-pro-cinematic-hip-hop-90bpm-key",
+      "title": "Crime Family",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 90,
+      "musicalKey": "N/A",
+      "url": "./beats/Crime%20Family%20-%20TRK%20PRO%20-%20Cinematic%20Hip%20Hop%20-%2090BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-brooklyn-grime-trk-pro-gritty-boombap-96bpm-key",
+      "title": "Brooklyn Grime",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 96,
+      "musicalKey": "N/A",
+      "url": "./beats/Brooklyn%20Grime%20-%20TRK%20PRO%20-%20Gritty%20Boombap%20-%2096BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-raw-grime-trk-pro-gritty-boombap-96bpm-key",
+      "title": "Raw Grime",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 96,
+      "musicalKey": "N/A",
+      "url": "./beats/Raw%20Grime%20-%20TRK%20PRO%20-%20Gritty%20Boombap%20-%2096BPM%20-%20%5BKey%5D.mp3"
+    },
+    {
+      "id": "public-b-minor-midnight-ii-trk-pro-r-b-85bpm-b-menor",
+      "title": "B Minor Midnight II",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 85,
+      "musicalKey": "B menor",
+      "url": "./beats/B%20Minor%20Midnight%20II%20-%20TRK%20PRO%20-%20R%26B%20-%2085BPM%20-%20B%20menor.mp3"
+    },
+    {
+      "id": "public-brass-noir-trk-pro-boombap-90bpm-g-minor",
+      "title": "Brass Noir",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 90,
+      "musicalKey": "G minor",
+      "url": "./beats/Brass%20Noir%20-%20TRK%20PRO%20-%20Boombap%20-%2090BPM%20-%20G%20minor.mp3"
+    },
+    {
+      "id": "public-santiago-mirage-trk-pro-chilean-hip-hop-96bpm-c-minor",
+      "title": "Santiago Mirage",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 96,
+      "musicalKey": "C# minor",
+      "url": "./beats/Santiago%20Mirage%20-%20TRK%20PRO%20-%20Chilean%20Hip%20Hop%20-%2096BPM%20-%20C%23%20minor.mp3"
+    },
+    {
+      "id": "public-oud-iron-trk-pro-chilean-hip-hop-96bpm-c-minor",
+      "title": "Oud & Iron",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 96,
+      "musicalKey": "C Minor",
+      "url": "./beats/Oud%20%26%20Iron%20-%20TRK%20PRO%20-%20Chilean%20Hip%20Hop%20-%2096BPM%20-%20C%20Minor.mp3"
+    },
+    {
+      "id": "public-analog-menace-trk-pro-funky-rap-95bpm-d-minor",
+      "title": "Analog Menace",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 95,
+      "musicalKey": "D minor",
+      "url": "./beats/Analog%20Menace%20-%20TRK%20PRO%20-%20Funky%20Rap%20-%2095BPM%20-%20D%20minor.mp3"
+    },
+    {
+      "id": "public-midnight-fjord-trk-pro-trap-soul-90bpm-d-minor",
+      "title": "Midnight Fjord",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 90,
+      "musicalKey": "D minor",
+      "url": "./beats/Midnight%20Fjord%20-%20TRK%20PRO%20-%20Trap%20Soul%20-%2090BPM%20-%20D%20minor.mp3"
+    },
+    {
+      "id": "public-dead-tape-trk-pro-horrorcore-95bpm-d-minor",
+      "title": "Dead Tape",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 95,
+      "musicalKey": "D minor",
+      "url": "./beats/Dead%20Tape%20-%20TRK%20PRO%20-%20Horrorcore%20-%2095BPM%20-%20D%20minor.mp3"
+    },
+    {
+      "id": "public-cold-wax-trk-pro-hardcore-boombap-92bpm-d-menor",
+      "title": "Cold Wax",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 92,
+      "musicalKey": "D menor",
+      "url": "./beats/Cold%20Wax%20-%20TRK%20PRO%20-%20Hardcore%20Boombap%20-%2092BPM%20-%20D%20menor.mp3"
+    },
+    {
+      "id": "public-cold-asphalt-trk-pro-hardcore-boombap-92bpm-d-menor",
+      "title": "Cold Asphalt",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 92,
+      "musicalKey": "D menor",
+      "url": "./beats/Cold%20Asphalt%20-%20TRK%20PRO%20-%20Hardcore%20Boombap%20-%2092BPM%20-%20D%20menor.mp3"
+    },
+    {
+      "id": "trk-boombap-callejon",
+      "title": "Callejón 94",
+      "producer": "TRK PRO",
+      "style": "Boom Bap Crudo",
+      "bpm": 90,
+      "musicalKey": "F menor",
+      "url": "./beats/trk-callejon-90bpm.mp3"
+    },
+    {
+      "id": "trk-drumless-terciopelo",
+      "title": "Terciopelo Gris",
+      "producer": "TRK PRO",
+      "style": "Drumless",
+      "bpm": 82,
+      "musicalKey": "C menor",
+      "url": "./beats/trk-terciopelo-82bpm.mp3"
+    },
+    {
+      "id": "trk-trap-subsuelo",
+      "title": "Subsuelo 808",
+      "producer": "TRK PRO",
+      "style": "Trap Oscuro",
+      "bpm": 138,
+      "musicalKey": "D# menor",
+      "url": "./beats/trk-subsuelo-138bpm.mp3"
+    }
+  ]
+}
