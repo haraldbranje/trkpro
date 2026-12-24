@@ -908,6 +908,143 @@ p {
 }
 
 /* ==========================================================================
+   Beats Catalog — Compact Horizontal Rows with Mini Visualizer (/beats/ only)
+   ========================================================================== */
+.beats-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.beat-row {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 14px 18px;
+  display: grid;
+  grid-template-columns: 52px minmax(180px, 1fr) minmax(220px, 1.25fr) auto;
+  align-items: center;
+  gap: 18px;
+  transition: border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.beat-row:hover {
+  border-color: var(--border-strong);
+}
+
+.beat-row.is-playing {
+  border-color: var(--accent);
+  background-color: var(--bg-elevated);
+}
+
+.beat-viz-btn {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: radial-gradient(circle at 50% 100%, rgba(229, 9, 20, 0.16), transparent 72%), #0E0E0E;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.beat-viz-btn:hover {
+  border-color: var(--border-strong);
+}
+
+.beat-row.is-playing .beat-viz-btn {
+  border-color: var(--accent);
+  background: radial-gradient(circle at 50% 100%, rgba(229, 9, 20, 0.3), transparent 75%), #120B0B;
+}
+
+.beat-viz-bars {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 3px;
+  height: 24px;
+}
+
+.beat-viz-bar {
+  width: 3px;
+  border-radius: 2px;
+  background-color: #4A4A4A;
+  transform-origin: bottom;
+  transition: background-color var(--transition-fast);
+}
+
+.beat-viz-bar:nth-child(1) { height: 8px; }
+.beat-viz-bar:nth-child(2) { height: 15px; }
+.beat-viz-bar:nth-child(3) { height: 11px; }
+.beat-viz-bar:nth-child(4) { height: 22px; }
+.beat-viz-bar:nth-child(5) { height: 14px; }
+.beat-viz-bar:nth-child(6) { height: 18px; }
+.beat-viz-bar:nth-child(7) { height: 9px; }
+
+.beat-row.is-playing .beat-viz-bar {
+  background-color: var(--accent);
+  animation: trk-eq 0.9s ease-in-out infinite alternate;
+}
+
+.beat-row.is-playing .beat-viz-bar:nth-child(1) { animation-duration: 0.62s; animation-delay: 0.05s; }
+.beat-row.is-playing .beat-viz-bar:nth-child(2) { animation-duration: 0.48s; animation-delay: 0.18s; }
+.beat-row.is-playing .beat-viz-bar:nth-child(3) { animation-duration: 0.72s; animation-delay: 0.02s; }
+.beat-row.is-playing .beat-viz-bar:nth-child(4) { animation-duration: 0.44s; animation-delay: 0.25s; }
+.beat-row.is-playing .beat-viz-bar:nth-child(5) { animation-duration: 0.66s; animation-delay: 0.12s; }
+.beat-row.is-playing .beat-viz-bar:nth-child(6) { animation-duration: 0.54s; animation-delay: 0.30s; }
+.beat-row.is-playing .beat-viz-bar:nth-child(7) { animation-duration: 0.76s; animation-delay: 0.09s; }
+
+@keyframes trk-eq {
+  0% { transform: scaleY(0.28); }
+  50% { transform: scaleY(1); }
+  100% { transform: scaleY(0.45); }
+}
+
+.beat-row-info {
+  min-width: 0;
+}
+
+.beat-row-title {
+  font-family: var(--font-display);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.beat-row-meta {
+  margin-top: 4px;
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.beat-row-player {
+  min-width: 0;
+}
+
+.beat-row-player .beat-audio {
+  margin-top: 0;
+  height: 36px;
+}
+
+.beat-row-actions {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+/* ==========================================================================
    Modal (Descarga MP3)
    ========================================================================== */
 .modal-backdrop {
@@ -1374,6 +1511,19 @@ p {
   .footer-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  .beat-row {
+    grid-template-columns: 52px minmax(150px, 1fr) minmax(200px, 1.2fr);
+    gap: 14px 16px;
+  }
+
+  .beat-row-actions {
+    grid-column: 1 / -1;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    padding-top: 12px;
+    border-top: 1px solid var(--border-subtle);
+  }
 }
 
 @media (max-width: 768px) {
@@ -1406,6 +1556,26 @@ p {
   .form-grid,
   .footer-grid {
     grid-template-columns: 1fr;
+  }
+
+  .beat-row {
+    grid-template-columns: 48px minmax(0, 1fr);
+    padding: 14px;
+    gap: 12px 14px;
+  }
+
+  .beat-viz-btn {
+    width: 48px;
+    height: 48px;
+  }
+
+  .beat-row-player {
+    grid-column: 1 / -1;
+  }
+
+  .beat-row-title,
+  .beat-row-meta {
+    white-space: normal;
   }
 }
 
