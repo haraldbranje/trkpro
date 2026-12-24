@@ -29,6 +29,10 @@
       homeLicenseBtn: 'Descargar / Licencia',
       writeStationBtn: 'Escribir en Station',
       downloadMp3Btn: 'Descargar MP3',
+      rowWavBtn: 'WAV / Trackout',
+      rowStationBtn: 'Station',
+      playAria: 'Reproducir ',
+      pauseAria: 'Pausar ',
       wavTrackoutBtn: 'WAV / Trackout / Exclusiva',
       emptyTitle: 'Sin instrumentales con esos filtros',
       emptyDesc: 'Prueba limpiar el buscador o seleccionar otro rango de BPM y género.',
@@ -40,6 +44,10 @@
       homeLicenseBtn: 'Download / License',
       writeStationBtn: 'Write in Station',
       downloadMp3Btn: 'Download MP3',
+      rowWavBtn: 'WAV / Trackout',
+      rowStationBtn: 'Station',
+      playAria: 'Play ',
+      pauseAria: 'Pause ',
       wavTrackoutBtn: 'WAV / Trackout / Exclusive',
       emptyTitle: 'No instrumentals match these filters',
       emptyDesc: 'Try clearing the search input or selecting another BPM range and genre.',
@@ -51,6 +59,10 @@
       homeLicenseBtn: 'Télécharger / Licence',
       writeStationBtn: 'Écrire dans Station',
       downloadMp3Btn: 'Télécharger MP3',
+      rowWavBtn: 'WAV / Trackout',
+      rowStationBtn: 'Station',
+      playAria: 'Lire ',
+      pauseAria: 'Mettre en pause ',
       wavTrackoutBtn: 'WAV / Trackout / Exclusive',
       emptyTitle: 'Aucun instrumental ne correspond à ces filtres',
       emptyDesc: 'Essayez de vider la recherche ou de choisir une autre plage de BPM et un autre genre.',
@@ -62,6 +74,10 @@
       homeLicenseBtn: 'Baixar / Licença',
       writeStationBtn: 'Escrever na Station',
       downloadMp3Btn: 'Baixar MP3',
+      rowWavBtn: 'WAV / Trackout',
+      rowStationBtn: 'Station',
+      playAria: 'Reproduzir ',
+      pauseAria: 'Pausar ',
       wavTrackoutBtn: 'WAV / Trackout / Exclusiva',
       emptyTitle: 'Nenhum instrumental encontrado com esses filtros',
       emptyDesc: 'Tente limpar a busca ou escolher outro intervalo de BPM e gênero.',
@@ -220,9 +236,16 @@
         audioEl.pause();
       }
     });
-    document.querySelectorAll('.beat-card').forEach(function (card) {
-      var cardAudio = card.querySelector('audio[data-beat-audio]');
-      card.classList.toggle('is-playing', Boolean(cardAudio && !cardAudio.paused));
+    document.querySelectorAll('.beat-card, .beat-row').forEach(function (item) {
+      var itemAudio = item.querySelector('audio[data-beat-audio]');
+      var playing = Boolean(itemAudio && !itemAudio.paused);
+      item.classList.toggle('is-playing', playing);
+      var vizBtn = item.querySelector('.beat-viz-btn');
+      if (vizBtn) {
+        vizBtn.setAttribute('aria-pressed', String(playing));
+        var beatTitle = vizBtn.getAttribute('data-beat-title') || '';
+        vizBtn.setAttribute('aria-label', (playing ? t.pauseAria : t.playAria) + beatTitle);
+      }
     });
   }
 
@@ -390,6 +413,137 @@
     return card;
   }
 
+  function createBeatRow(beat) {
+    var row = document.createElement('article');
+    row.className = 'beat-row';
+    row.setAttribute('data-beat-id', beat.id);
+
+    var vizBtn = document.createElement('button');
+    vizBtn.type = 'button';
+    vizBtn.className = 'beat-viz-btn';
+    vizBtn.setAttribute('aria-pressed', 'false');
+    vizBtn.setAttribute('aria-label', t.playAria + beat.title);
+    vizBtn.setAttribute('data-beat-title', beat.title);
+
+    var vizBars = document.createElement('div');
+    vizBars.className = 'beat-viz-bars';
+    vizBars.setAttribute('aria-hidden', 'true');
+    for (var b = 0; b < 7; b++) {
+      var vizBar = document.createElement('span');
+      vizBar.className = 'beat-viz-bar';
+      vizBars.appendChild(vizBar);
+    }
+    vizBtn.appendChild(vizBars);
+
+    var info = document.createElement('div');
+    info.className = 'beat-row-info';
+
+    var title = document.createElement('h2');
+    title.className = 'beat-row-title';
+    title.textContent = beat.title;
+
+    var meta = document.createElement('div');
+    meta.className = 'beat-row-meta';
+    var metaText = beat.genre + ' · ' + beat.bpm + ' BPM · ' + beat.key;
+    if (beat.producer && beat.producer.trim().toUpperCase() !== 'TRK PRO') {
+      metaText += ' · ' + beat.producer.trim();
+    }
+    meta.textContent = metaText;
+
+    info.appendChild(title);
+    info.appendChild(meta);
+
+    var playerWrap = document.createElement('div');
+    playerWrap.className = 'beat-row-player';
+
+    var audio = document.createElement('audio');
+    audio.className = 'beat-audio';
+    audio.controls = true;
+    audio.preload = 'none';
+    audio.setAttribute('data-beat-audio', beat.id);
+
+    var fallbackUrl = getPreviewWavBlobUrl(beat);
+    if (beat.audioUrl) {
+      audio.src = beat.audioUrl;
+      audio.addEventListener('error', function () {
+        if (audio.src !== fallbackUrl) {
+          audio.src = fallbackUrl;
+        }
+      });
+    } else {
+      audio.src = fallbackUrl;
+    }
+
+    function syncRowState(playing) {
+      row.classList.toggle('is-playing', playing);
+      vizBtn.setAttribute('aria-pressed', String(playing));
+      vizBtn.setAttribute('aria-label', (playing ? t.pauseAria : t.playAria) + beat.title);
+    }
+
+    audio.addEventListener('play', function () {
+      pauseOtherAudio(audio);
+      syncRowState(true);
+    });
+    audio.addEventListener('pause', function () {
+      syncRowState(false);
+    });
+    audio.addEventListener('ended', function () {
+      syncRowState(false);
+    });
+
+    vizBtn.addEventListener('click', function () {
+      if (audio.paused) {
+        var playPromise = audio.play();
+        if (playPromise && typeof playPromise.catch === 'function') {
+          playPromise.catch(function () {});
+        }
+      } else {
+        audio.pause();
+      }
+    });
+
+    playerWrap.appendChild(audio);
+
+    var actions = document.createElement('div');
+    actions.className = 'beat-row-actions';
+
+    var mp3Btn = document.createElement('button');
+    mp3Btn.type = 'button';
+    mp3Btn.className = 'btn btn-primary btn-sm';
+    mp3Btn.textContent = t.downloadMp3Btn;
+    mp3Btn.addEventListener('click', function () {
+      openMp3Modal(beat, audio.currentSrc || beat.audioUrl || fallbackUrl);
+    });
+
+    var licenseBtn = document.createElement('a');
+    licenseBtn.className = 'btn btn-secondary btn-sm';
+    licenseBtn.target = '_blank';
+    licenseBtn.rel = 'noopener noreferrer';
+    licenseBtn.href = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(
+      t.waLicensePrefix + beat.title
+    );
+    licenseBtn.textContent = t.rowWavBtn;
+    licenseBtn.setAttribute('aria-label', t.wavTrackoutBtn + ' — ' + beat.title);
+    licenseBtn.title = t.wavTrackoutBtn;
+
+    var stationBtn = document.createElement('a');
+    stationBtn.href = stationBase;
+    stationBtn.className = 'btn btn-ghost btn-sm';
+    stationBtn.textContent = t.rowStationBtn;
+    stationBtn.setAttribute('aria-label', t.writeStationBtn + ' — ' + beat.title);
+    stationBtn.title = t.writeStationBtn;
+
+    actions.appendChild(mp3Btn);
+    actions.appendChild(licenseBtn);
+    actions.appendChild(stationBtn);
+
+    row.appendChild(vizBtn);
+    row.appendChild(info);
+    row.appendChild(playerWrap);
+    row.appendChild(actions);
+    return row;
+  }
+
   function renderDynamicGenres() {
     var genreContainer = document.querySelector('[data-dynamic-genres]');
     if (!genreContainer) return;
@@ -473,7 +627,7 @@
     }
 
     filtered.forEach(function (beat) {
-      catalogGrid.appendChild(createBeatCard(beat, false));
+      catalogGrid.appendChild(createBeatRow(beat));
     });
   }
 
