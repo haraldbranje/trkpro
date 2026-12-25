@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Visualizer | TRK PRO</title>
+    <meta
+      name="description"
+      content="Generador de tarjeta visual con visualizador de audio reactivo TRK PRO en formatos 9:16, 1:1 y 16:9, guías de zona segura, Modo Limpio y generador de descripción para redes sociales."
+    />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./visualizer.css" />
+  </head>
+  <body>
+    <!-- Studio Header -->
+    <header class="vz-header">
+      <a href="../index.html" class="vz-brand" title="Volver a TRK PRO">
+        <svg width="20" height="16" viewBox="0 0 28 20" aria-hidden="true">
+          <rect x="1" y="9" width="2.2" height="6" rx="1.1" fill="#FFFFFF" />
+          <rect x="5" y="5" width="2.2" height="10" rx="1.1" fill="#FFFFFF" />
+          <rect x="9" y="7" width="2.2" height="8" rx="1.1" fill="#FFFFFF" />
+          <rect x="13" y="2" width="2.2" height="13" rx="1.1" fill="#FF0000" />
+          <rect x="17" y="6" width="2.2" height="9" rx="1.1" fill="#FFFFFF" />
+          <rect x="21" y="4" width="2.2" height="11" rx="1.1" fill="#FFFFFF" />
+          <rect x="25" y="8" width="2.2" height="7" rx="1.1" fill="#FFFFFF" />
+        </svg>
+        <span>TRK <span class="vz-brand-red">PRO</span></span>
+      </a>
+
+      <div class="vz-format-group" role="group" aria-label="Selector de formato">
+        <button type="button" class="vz-format-btn is-active" data-ratio-btn="9:16" aria-pressed="true">9:16 Vertical</button>
+        <button type="button" class="vz-format-btn" data-ratio-btn="1:1" aria-pressed="false">1:1 Cuadrado</button>
+        <button type="button" class="vz-format-btn" data-ratio-btn="16:9" aria-pressed="false">16:9 Horizontal</button>
+      </div>
+
+      <div class="vz-header-actions">
+        <button type="button" id="vz-safe-toggle" class="vz-btn vz-btn-secondary vz-btn-sm" aria-pressed="false">
+          Mostrar guía Safe Zone
+        </button>
+        <button type="button" id="vz-clean-toggle" class="vz-btn vz-btn-primary vz-btn-sm">
+          Modo Limpio (H)
+        </button>
+      </div>
+    </header>
+
+    <main class="vz-workspace">
+      <!-- Live Canvas Stage -->
+      <section class="vz-stage" aria-label="Lienzo de vista previa del visualizador">
+        <div id="vz-card" class="vz-card" data-ratio="9:16">
+          <img
+            id="vz-card-bg"
+            class="vz-card-bg"
+            src="../assets/img/beatstation-pads.jpg"
+            alt="Fondo de tarjeta visual TRK PRO"
+            referrerpolicy="no-referrer"
+          />
+          <div class="vz-card-overlay" aria-hidden="true"></div>
+
+          <div class="vz-card-inner">
+            <!-- Top-left Brand Header -->
+            <div class="vz-card-head">
+              <svg class="vz-card-icon" viewBox="0 0 28 20" aria-hidden="true">
+                <rect x="1" y="9" width="2.2" height="6" rx="1.1" fill="#FFFFFF" />
+                <rect x="5" y="5" width="2.2" height="10" rx="1.1" fill="#FFFFFF" />
+                <rect x="9" y="7" width="2.2" height="8" rx="1.1" fill="#FFFFFF" />
+                <rect x="13" y="2" width="2.2" height="13" rx="1.1" fill="#FF0000" />
+                <rect x="17" y="6" width="2.2" height="9" rx="1.1" fill="#FFFFFF" />
+                <rect x="21" y="4" width="2.2" height="11" rx="1.1" fill="#FFFFFF" />
+                <rect x="25" y="8" width="2.2" height="7" rx="1.1" fill="#FFFFFF" />
+              </svg>
+              <div class="vz-card-brand">
+                TRK <span class="vz-red">PRO</span><span class="vz-card-brand-sep">·</span><span class="vz-card-brand-sub">Instrumental</span>
+              </div>
+            </div>
+
+            <!-- Center Reactive Canvas Visualizer -->
+            <div class="vz-card-viz-wrap">
+              <canvas id="vz-canvas" class="vz-canvas" aria-label="Visualizador de audio reactivo"></canvas>
+            </div>
+
+            <!-- Bottom Track Info -->
+            <div class="vz-card-foot">
+              <h1 id="vz-display-title" class="vz-card-title">Noche en el Studio</h1>
+              <div id="vz-display-meta" class="vz-card-meta">Trap · 140 BPM · F#m</div>
+              <div class="vz-card-divider" aria-hidden="true"></div>
+              <div id="vz-display-note" class="vz-card-note">Disponible en catálogo</div>
+            </div>
+          </div>
+
+          <!-- Social Media Safe Zone Overlay -->
+          <div class="vz-safe-overlay" aria-hidden="true">
+            <div class="vz-sz-band vz-sz-top">
+              <span class="vz-sz-label">Zona superior ~15%</span>
+            </div>
+            <div class="vz-sz-band vz-sz-right">
+              <span class="vz-sz-label">Iconos ~18%</span>
+            </div>
+            <div class="vz-sz-band vz-sz-bottom">
+              <span class="vz-sz-label">Descripción / Audio ~28%</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Control Panel -->
+      <aside class="vz-panel" aria-label="Controles del visualizador">
+        <!-- Audio & Playback -->
+        <section class="vz-section">
+          <h2 class="vz-section-title">Audio y reproducción</h2>
+
+          <div class="vz-field">
+            <label for="vz-catalog-select" class="vz-label">Seleccionar beat del catálogo</label>
+            <select id="vz-catalog-select" class="vz-select"></select>
+          </div>
+
+          <div class="vz-file-row">
+            <label for="vz-audio-upload" class="vz-file-label">
+              <span>Cargar MP3 / WAV local</span>
+            </label>
+            <input id="vz-audio-upload" type="file" accept="audio/*" class="sr-only" />
+          </div>
+
+          <div id="vz-audio-status" class="vz-audio-status">Listo para reproducir</div>
+
+          <div class="vz-transport">
+            <div class="vz-transport-row">
+              <button type="button" id="vz-play-btn" class="vz-btn vz-btn-primary vz-btn-sm">
+                Reproducir
+              </button>
+              <input
+                id="vz-progress"
+                type="range"
+                class="vz-range"
+                min="0"
+                max="100"
+                step="0.1"
+                value="0"
+                aria-label="Progreso de reproducción"
+              />
+              <span id="vz-time" class="vz-time">0:00</span>
+            </div>
+
+            <div class="vz-transport-row">
+              <button type="button" id="vz-mute-btn" class="vz-btn vz-btn-secondary vz-btn-sm" aria-pressed="false">
+                Volumen
+              </button>
+              <input
+                id="vz-volume"
+                type="range"
+                class="vz-range"
+                min="0"
+                max="1"
+                step="0.01"
+                value="0.85"
+                aria-label="Nivel de volumen"
+              />
+              <span id="vz-volume-label" class="vz-time">85%</span>
+            </div>
+          </div>
+
+          <audio id="vz-audio" preload="metadata" crossorigin="anonymous"></audio>
+        </section>
+
+        <!-- Background Image -->
+        <section class="vz-section">
+          <h2 class="vz-section-title">Imagen de fondo</h2>
+
+          <div class="vz-file-row">
+            <label for="vz-bg-upload" class="vz-file-label">
+              <span>Cargar imagen desde PC</span>
+            </label>
+            <input id="vz-bg-upload" type="file" accept="image/*" class="sr-only" />
+            <button type="button" id="vz-bg-reset" class="vz-btn vz-btn-secondary vz-btn-sm">Restablecer</button>
+          </div>
+
+          <div class="vz-bg-presets" role="group" aria-label="Fondos del estudio TRK PRO">
+            <button type="button" class="vz-bg-thumb is-active" data-bg-preset="../assets/img/beatstation-pads.jpg" aria-label="Fondo pads rojos">
+              <img src="../assets/img/beatstation-pads.jpg" alt="" referrerpolicy="no-referrer" />
+            </button>
+            <button type="button" class="vz-bg-thumb" data-bg-preset="../assets/img/harald-branje-studio.jpg" aria-label="Fondo estudio Harald Branje">
+              <img src="../assets/img/harald-branje-studio.jpg" alt="" referrerpolicy="no-referrer" />
+            </button>
+            <button type="button" class="vz-bg-thumb" data-bg-preset="../assets/img/mastering-rack.jpg" aria-label="Fondo rack de mastering">
+              <img src="../assets/img/mastering-rack.jpg" alt="" referrerpolicy="no-referrer" />
+            </button>
+            <button type="button" class="vz-bg-thumb" data-bg-preset="../assets/img/vocal-mic.jpg" aria-label="Fondo micrófono vocal">
+              <img src="../assets/img/vocal-mic.jpg" alt="" referrerpolicy="no-referrer" />
+            </button>
+            <button type="button" class="vz-bg-thumb" data-bg-preset="../assets/img/studio-room.jpg" aria-label="Fondo sala de producción">
+              <img src="../assets/img/studio-room.jpg" alt="" referrerpolicy="no-referrer" />
+            </button>
+          </div>
+        </section>
+
+        <!-- Track Metadata -->
+        <section class="vz-section">
+          <h2 class="vz-section-title">Textos de la tarjeta</h2>
+
+          <div class="vz-field">
+            <label for="vz-input-title" class="vz-label">Título del track</label>
+            <input id="vz-input-title" type="text" class="vz-input" value="Noche en el Studio" maxlength="60" />
+          </div>
+
+          <div class="vz-field-row">
+            <div class="vz-field">
+              <label for="vz-input-genre" class="vz-label">Género</label>
+              <input id="vz-input-genre" type="text" class="vz-input" value="Trap" maxlength="32" />
+            </div>
+            <div class="vz-field">
+              <label for="vz-input-bpm" class="vz-label">BPM</label>
+              <input id="vz-input-bpm" type="number" class="vz-input" value="140" min="40" max="240" />
+            </div>
+          </div>
+
+          <div class="vz-field-row">
+            <div class="vz-field">
+              <label for="vz-input-key" class="vz-label">Tonalidad</label>
+              <input id="vz-input-key" type="text" class="vz-input" value="F#m" maxlength="16" />
+            </div>
+            <div class="vz-field">
+              <label for="vz-input-note" class="vz-label">Texto inferior</label>
+              <input id="vz-input-note" type="text" class="vz-input" value="Disponible en catálogo" maxlength="48" />
+            </div>
+          </div>
+        </section>
+
+        <!-- Social Description Generator -->
+        <section class="vz-section">
+          <div class="vz-desc-actions">
+            <h2 class="vz-section-title">Descripción para redes</h2>
+            <button type="button" id="vz-copy-desc" class="vz-btn vz-btn-primary vz-btn-sm">
+              Copiar descripción
+            </button>
+          </div>
+          <label for="vz-social-desc" class="sr-only">Texto generado para redes sociales</label>
+          <textarea id="vz-social-desc" class="vz-textarea" spellcheck="false"></textarea>
+        </section>
+      </aside>
+    </main>
+
+    <div id="vz-toast" class="vz-toast" role="status" aria-live="polite"></div>
+
+    <script src="./visualizer.js"></script>
+  </body>
+</html>
